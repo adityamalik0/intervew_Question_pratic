@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+
+<script>
+//  Question 1:-
+
+//  Input: "hello"
+// Output: "olleh" 
+
+// function reverse(name){
+//     let rev = ""
+//     for(let i=name.length-1; i>=0;i--){
+//         rev+=name[i]   
+//     }
+//     console.log(rev);
+
+// }
+// reverse("hello")
+
+///  split  reverse  join  
+
+///////////////////////////////////////////////////////
+
+//  Question 2:-
+
+// madam  → palindrome
+// racecar → palindrome
+// hello → not palindrome
+
+
+// function palindrom(name){
+//     let rev = "";
+//     for(let i=name.length-1;i>=0;i--){
+//         rev+=name[i];   
+//     }
+//       console.log(rev===name? "is a palindrom number" : "not palindrom");
+// }
+
+// palindrom("ohohjf")
+
+/////////////////////////
+
+// function palindrom(num){
+//     let orignal = num;
+//     let rev = 0;
+//     while(num>0){
+//         let last = num%10;
+//         rev = rev*10+last;
+//         num = Math.floor(num/10)
+        
+//     }
+
+//     console.log(rev===orignal?"true":"false");
+    
+
+// }
+
+// palindrom(121)
+
+//////////////////////////
+
+// function palindrom(num){
+    
+//     let rev = 0;
+//     while(num>0){
+//         let last = num%10;
+//         rev = rev*10+last;
+//         num = Math.floor(num/10)  
+//     }
+//     console.log(rev);
+// }
+
+// palindrom(12345)
+
+////////////////////////////////////////////////////
+
+//  Question 3:-
+
+// find the largest number in array
+
+// let arr = [2,3,4,5,6,7]
+// let num1 = arr[0];
+
+// for(let i=0; i<arr.length;i++){
+//     if(arr[i]>num1){
+//         num1=arr[i] 
+//     }
+// }
+// console.log(num1);
+
+///////////////////////////////////////////////////////
+
+// Question 4: Find Second Largest Number in Array
+
+// let arr =[2,3,4,5,6,7,8];
+// let largest =  arr[0];
+
+// for(let i=0;i<arr.length;i++){
+//       if(arr[i]>largest){
+//         largest=arr[i]
+//       }
+// }
+  
+// let second = -Infinity;
+
+// for(let i=0;i<arr.length;i++){
+//     if(arr[i]>second && arr[i]<largest){
+//         second=arr[i]
+//     }
+// }
+// console.log(second);
+
+/////////////////////////////////////////
+
+// Question 5: Find Second smallest Number in Array
+
+// let arr = [3,4,5,6,7]
+// let smallest = arr[0];
+
+// for(let i=0;i<arr.length;i++){
+//     if(arr[i]<smallest){
+//         smallest=arr[i]
+//     }
+// }
+
+// let second = Infinity;
+ 
+// for(let i=0;i<arr.length;i++){
+//     if(arr[i]<second && arr[i]>smallest){
+//         second=arr[i]
+//     }
+// }
+// console.log(second);
+
+/////////////////////////////////////////////////////////
+
+// Question 5: Count String
+
+// function count(a){
+ 
+//     let total = 0;
+
+//     for(let i=0; i<a.length;i++){
+//         total++;
+//     }
+//     console.log(total);
+
+// }
+
+// count("hello")
+
+////////////////////////////////////////////////////////////
+
+
+// Question 5: Count Vowels in a String
+
+// function count(a){
+ 
+//     let total = 0;
+
+//     for(let i=0; i<a.length;i++){
+//         if(a[i]==="a"|| a[i]==="e"||a[i]==="i"||a[i]==="o"||a[i]==="u"){
+//         total++;
+//         }
+//     }
+//     console.log(total);
+
+// }
+
+// count("hello")
+
+////////////////////////////////////////////////////////////////
+
+// Question 6: Find Duplicate Elements in Array
+
+// let arr = [1,2,3,4,1,2,5,7]
+
+// let dub = [];
+
+// for(let i=0;i<arr.length;i++){
+//     for(let j=i+1;j<arr.length;j++){
+//         if(arr[i]===arr[j]){
+//             dub.push(arr[j])
+//         }
+//     }
+// }
+
+// console.log(dub);
+
+//////////////////////////////////////////////////////////////////
+
+// Question 7: Check if Two Strings are Anagrams
+
+// function string(a1,a2){
+
+//     // if(a1.length !== a2.length){
+//     //     return false;
+//     // }
+//         for(let i=0; i<a1.length;i++){
+        
+//             if(a2.includes(a1[i])){
+//                 return true;
+//             }
+//         }
+//         return false;
+    
+
+
+// }
+//  let res  = string("aditya", "atida")
+//  console.log(res);
+
+/////////////////////////////////////////////////////
+
+// Reverse an Array
+
+// let arr = [2,3,4,5,6,7,8]
+
+// let rev = [];
+// for(let i=arr.length-1;i>=0;i--){
+//     rev.push(arr[i])
+// }
+// console.log(rev);
+
+
+///////////////////////////////////////////////////
+
+
+// Remove Duplicates from Array
+// let arr = [1,2,3,4,5,6,1,2,3]
+
+// let arrn = [];
+
+// for(let i=0;i<arr.length;i++){
+//     if(!arrn.includes(arr[i])){
+//         arrn.push(arr[i])
+//     }
+// }
+
+// console.log(arrn);
+
+//////////////////////////////////////////////////
+
+// find Duplicate from Array
+// let arr = [1,2,3,4,5,6,1,2,3]
+// let neww = [];
+
+// for(let i=0;i<arr.length;i++){
+//     for(let j=i+1;j<arr.length;j++){
+//         if(arr[i]===arr[j]){
+//             neww.push(arr[j])
+//         }
+//     }
+// }
+// console.log(neww);
+
+///////////////////////////////////////////////////
+
+// Check Prime Number
+
+// function prime(num){
+
+//     let isprime = true;
+
+//     if(num<=1){
+//     isprime = false;
+//     }
+//     for(let i=2;i<num;i++){
+//         if(num%i===0){
+//             isprime=false;
+//         }
+//     }
+//     return isprime
+
+
+// }
+// let res = prime(24);
+// console.log(res);
+
+////////////////////////////////////////////////
+
+// Print Fibonacci Series
+
+// function fibonacchi(num){
+
+//     let a=0;
+//     let b=1;
+//     console.log(a);
+//     console.log(b);
+//     for(let i=2; i<num;i++){
+//         let  c = a+b;
+//         console.log(c);
+//     a=b;
+//     b=c;    
+//     } 
+// }
+
+// fibonacchi(10)
+
+/////////////////////////////////////////////////
+
+ // Find Factorial of Number
+
+//  function factorial(num){
+
+//     let fact = 1;
+  
+
+//     for(let i=1;i<=num;i++){
+//         fact*=i;
+//     }
+//       console.log(fact);
+    
+
+//  }
+
+//  factorial(5)
+
+/////////////////////////////////////////////////////
+
+// Swap Two Numbers without third variable
+
+// function swap(a,b){
+
+    
+
+//     a = a+b;
+//     b = a-b;
+//       a = a-b;
+//       console.log( "a=",a ,"b=",b);
+      
+
+// }
+
+//   swap(2,4)
+
+///////////////////////////////////////////////
+
+
+// Find Sum of Array Elements
+
+// let arr = [2,3,4,5]
+
+// let sum = 0;
+
+// for(let i=0;i<arr.length;i++){
+
+//     sum+=arr[i]    
+
+// }
+// console.log(sum);
+
+//////////////////////////////////////////////
+
+
+// Find Average of Array
+
+// let arr = [2,3,4,5,6]
+
+// let avg = 0;
+// let sum = 0;
+
+
+// for(let i=0; i<arr.length;i++){
+//      sum += arr[i];
+//      avg= sum/arr.length;
+// }
+// console.log(avg);
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+
+</body>
+</html>
